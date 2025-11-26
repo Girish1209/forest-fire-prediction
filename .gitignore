@@ -1,0 +1,56 @@
+# ------------------------------
+# Python Cache & Bytecode
+# ------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# System Cache
+*.DS_Store
+Thumbs.db
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs & Temp Files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Streamlit & Matplotlib Cache
+.streamlit/
+.cache/
+.figure/
+
+# Model & Generated Files
+forest_fire_model.npz   # generated output, not needed in Git
+*.npz
+
+# Uploaded Input Files (Batch CSV Mode)
+uploads/
+*.csv
+
+# VS Code/User Settings
+.vscode/
+*.code-workspace
+
+# IDE Files
+.idea/
+*.iml
+
+# OS backup files
+*~
